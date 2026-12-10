@@ -4,10 +4,22 @@ import PackageDescription
 let package = Package(
     name: "map",
     platforms: [.macOS(.v27), .iOS(.v27), .tvOS(.v27), .watchOS(.v27), .visionOS(.v27)],
-    products: [.library(name: "Map", targets: ["Map"])],
+    products: [
+        .library(name: "Map", targets: ["Map"]),
+        .library(name: "Map Test Support", targets: ["Map Test Support"]),
+    ],
     targets: [
         .target(name: "Map"),
-        .testTarget(name: "Map Tests", dependencies: [.target(name: "Map")]),
+        .target(
+            name: "Map Test Support",
+            dependencies: [.target(name: "Map")],
+            path: "Tests/Support"
+        ),
+        .testTarget(
+            name: "Map Tests",
+            dependencies: [.target(name: "Map"), .target(name: "Map Test Support")],
+            path: "Tests/Map Tests"
+        ),
     ],
     swiftLanguageModes: [.v6]
 )
