@@ -4,6 +4,14 @@ Use this package when you need a transformation from one value to another as a v
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/map", branch: "main")`
+- `.product(name: "Map", package: "map")`
+- `.product(name: "Map Test Support", package: "map")`
+
 ## Products
 
 - `Map` (library)
@@ -23,6 +31,10 @@ Class: atom.
 
 - `Map` (struct)
 - `Map.Error` (enum)
+
+### Map_Test_Support
+
+- `Map.Laws` (enum)
 
 ## Laws
 
