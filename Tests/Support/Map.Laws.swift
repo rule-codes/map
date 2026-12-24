@@ -2,7 +2,6 @@ public import Map
 
 extension Map where Source: ~Copyable & ~Escapable, Target: ~Copyable & ~Escapable {
 
-    @frozen
     public enum Laws {}
 }
 
